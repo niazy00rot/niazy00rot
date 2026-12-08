@@ -48,13 +48,6 @@
 
 ---
 
-## 📊 GitHub Stats
-
-![Ahmed's GitHub stats](https://github-readme-stats.vercel.app/api?username=niazy00rot&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=niazy00rot&layout=compact&theme=tokyonight)
-
----
-
 ## 📫 How to reach me
 
 - Email: [ae8985145@gmail.com](mailto:ae8985145@gmail.com)
